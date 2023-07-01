@@ -21,6 +21,8 @@ The Student Support App for the University of Witwatersrand Department of Health
 1. [Requirements](https://github.com/Wits-SD3-404-Effort-not-Found/SPS-App/wiki/Requirements#requirements)
 2. [User Stories](https://github.com/Wits-SD3-404-Effort-not-Found/SPS-App/wiki/Requirements#user-stories)
 3. [User Acceptance Tests](https://github.com/Wits-SD3-404-Effort-not-Found/SPS-App/wiki/Requirements#user-acceptance-tests)
+4. [Docs](https://github.com/Wits-SD3-404-Effort-not-Found/SPS-App/wiki/Documentation)
+    1. [API](https://github.com/Wits-SD3-404-Effort-not-Found/SPS-App/wiki/API#endpoints)
 
 ### App Flow
 
